@@ -1,0 +1,2 @@
+D:/Freelnace/Ashish/beautician/android/app/.cxx/Debug/a4q3y6p3/x86/CMakeFiles/edit_cache.dir
+D:/Freelnace/Ashish/beautician/android/app/.cxx/Debug/a4q3y6p3/x86/CMakeFiles/rebuild_cache.dir
